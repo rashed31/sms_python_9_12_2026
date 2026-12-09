@@ -15,7 +15,7 @@ def get_all_student():
     return service.get_all_student()
 
 @router.get("/search/{roll}")
-def get_student_by_roll(roll):
+def get_student_by_roll(roll: str):
     service = StudentService()
     return service.get_student_by_roll(roll)
 
