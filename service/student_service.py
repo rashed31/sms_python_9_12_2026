@@ -20,7 +20,7 @@ class StudentService:
             response_list.append(StudentResponse.model_validate(student))
         return response_list
 
-    def get_student_by_roll(self, roll):
+    def get_student_by_roll(self, roll: str):
         student = self.repository.get_student(roll)
         return student
 
