@@ -17,7 +17,7 @@ def get_all_student():
 @router.get("/search/{roll}")
 def get_student_by_roll(roll):
     service = StudentService()
-    service.get_student_by_roll(roll)
+    return service.get_student_by_roll(roll)
 
 @router.patch("/update/{roll}", status_code=status.HTTP_200_OK)
 def update_student(roll: str, student: StudentUpdate):
